@@ -5,8 +5,8 @@ from mediapipe.tasks.python import vision
 
 # Set up the face detector
 options = vision.FaceDetectorOptions(
-    base_options=mp_python.BaseOptions(model_asset_path="blaze_face_short_range.tflite"),
-    running_mode=vision.RunningMode.VIDEO
+        base_options=mp_python.BaseOptions(model_asset_path="blaze_face_short_range.tflite"),
+        running_mode=vision.RunningMode.VIDEO
 )
 detector = vision.FaceDetector.create_from_options(options)
 
